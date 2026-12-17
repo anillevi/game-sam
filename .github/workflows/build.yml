@@ -1,0 +1,60 @@
+name: Build & Package SAW (macOS & Windows)
+
+on:
+  push:
+    branches: [ main, master ]
+    tags: [ 'v*' ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate all 49 level files
+        run: python3 tools/validate_levels.py
+
+  build-windows:
+    needs: validate
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure & Build (Windows x64 Release)
+        run: |
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DSAW_USE_FETCHCONTENT_RAYLIB=ON
+          cmake --build build --config Release -j
+
+      - name: Package Windows zip
+        shell: pwsh
+        run: |
+          $stage = "dist/SAW-SunilaAgentWoman"
+          New-Item -ItemType Directory -Force -Path $stage
+          Copy-Item build/Release/SAW.exe $stage/
+          Copy-Item -Recurse data $stage/
+          Copy-Item HOW_TO_PLAY.txt $stage/
+          Compress-Archive -Path $stage -DestinationPath dist/SAW-1.0.0-Windows-x64.zip -Force
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SAW-1.0.0-Windows-x64
+          path: dist/SAW-1.0.0-Windows-x64.zip
+
+  build-macos:
+    needs: validate
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install raylib via Homebrew
+        run: brew install raylib
+
+      - name: Build & Package SAW.app + DMG
+        run: bash packaging/package_macos.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SAW-1.0.0-macOS
+          path: dist/SAW-*.dmg

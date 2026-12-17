@@ -1,0 +1,96 @@
+====================================================================
+                  SAW — SUNILA AGENT WOMAN!
+                        Version 1.0.0
+====================================================================
+
+A loving retro espionage tribute to Secret Agent (1992), built
+especially for Agent Sunila!
+
+48 hand-crafted missions across 3 island episodes:
+  - Episode 1: THE HUNT FOR RED ROCK ROVER (Coral Outpost)
+  - Episode 2: KILL AGAIN ISLAND           (Volcanic Foundry)
+  - Episode 3: DR. NO BODY                 (Midnight Citadel)
+
+
+--------------------------------------------------------------------
+HOW TO LAUNCH (FIRST-TIME NOTE)
+--------------------------------------------------------------------
+WINDOWS (Sunila's PC):
+  1. Unzip the entire folder first (don't run straight from the zip).
+  2. Double-click SAW.exe.
+  3. Because this is a homemade indie game without a paid code-signing
+     certificate, Windows may show a blue "Windows protected your PC"
+     popup the very first time. Click "More info" -> "Run anyway".
+
+MAC:
+  1. Open the .dmg and drag SAW.app into Applications.
+  2. On first launch, if macOS says "unidentified developer", go to
+     System Settings -> Privacy & Security -> click "Open Anyway"
+     (or Right-click SAW.app -> Open).
+
+
+--------------------------------------------------------------------
+CONTROLS  (Keyboard & USB/Bluetooth Gamepad supported!)
+--------------------------------------------------------------------
+  Move / Climb Ladders   : Arrow Keys  or  W / A / S / D
+  Jump                   : Space, Z, or Ctrl  (tap for short hop!)
+  Drop Through Catwalk   : Down + Space  (or S + Space)
+  Shoot Spy Pistol       : X, Shift, Alt, or J
+  Pause / Menu           : Esc
+  Quick Retry Mission    : R
+  Island Map Quick-Hop   : Tab  (jumps to next active mission)
+
+  Display & Audio Shortcuts:
+    F11 / Cmd+F / Alt+Enter : Toggle Fullscreen
+    P                       : Toggle Enhanced Retro / Classic 1992 EGA
+    C                       : Toggle CRT Scanlines
+    I                       : Toggle Integer / Fit Scaling
+    M                       : Mute / Unmute Audio
+    F1                      : Toggle Help & Debug Overlay
+
+  *(You can also change Palette, CRT, Lives Mode, Audio Mode, Volume,
+    and Screen Shake inside Settings — they auto-save!)*
+
+
+--------------------------------------------------------------------
+YOUR MISSION
+--------------------------------------------------------------------
+1. Roam each Island Map and tackle missions #1-#15 in any order.
+2. Inside every standard mission:
+   - Grab colored KEYCARDS (Red, Blue, Yellow, Green) to unlock doors.
+     Each color also has a unique shape!
+   - Grab a FLOPPY DISK and walk up to a COMPUTER TERMINAL to shut
+     down deadly red laser barriers.
+   - Shoot the RADAR DISH 3 times to destroy it.
+   - Grab the DYNAMITE (TNT), walk up to the steel EXIT DOOR to plant
+     it, and STEP BACK before the fuse blows!
+   - Step through the glowing open exit to clear the mission.
+3. Clear all 15 radar levels to unlock #16 — the D.V.S. FORTRESS!
+   Defeat the Fortress Boss Core and escape before self-destruct!
+
+BONUS & GADGETS:
+  * S-A-W BONUS: Collect the letters S, A, and W in exact S -> A -> W
+    order for a massive +10,000 point bonus!
+  * SPY GLASSES: Reveal invisible platforms and shimmer secret walls.
+  * SPEED BOOTS: Boost run speed and jump height for the mission.
+  * EXPLOSIVE BARRELS: Shoot them for chain-reaction blasts!
+  * SECRET WALLS: Look closely for faint glints — walk right through!
+
+
+--------------------------------------------------------------------
+WHERE ARE SAVES STORED?
+--------------------------------------------------------------------
+Progress auto-saves after every cleared mission across 3 save slots:
+  - Windows: %APPDATA%\SAW-SunilaAgentWoman\
+  - Mac:     ~/Library/Application Support/SAW-SunilaAgentWoman/
+
+
+--------------------------------------------------------------------
+TOP SECRET CHEAT CODES  (type these letters during a mission!)
+--------------------------------------------------------------------
+  PJX  : Toggle God Mode (invincibility + golden aura)
+  ZGI  : Grant all keycards + Floppy Disk + Dynamite
+  UVK  : Grant +25 ammo
+  BOND : Instant mission clear
+
+Have fun saving the world, Agent Sunila!

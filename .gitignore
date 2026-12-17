@@ -1,0 +1,18 @@
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Packaging outputs
+dist/
+*.dmg
+*.zip
